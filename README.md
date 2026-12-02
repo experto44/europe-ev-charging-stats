@@ -6,7 +6,7 @@ How many public charging stations each of 42 countries has (41 in Europe, plus G
 
 The figures come from the catalogue behind [GeoCharge](https://geocharge.net/), a free EV charger map for Android and iPhone. New snapshots are added over time; the country pages on geocharge.net update every night.
 
-**Snapshot:** 16 November 2026 · **Countries:** 42 · **Stations:** 411,903 · **Plugs:** 1,324,024 · **Stations with 150 kW or more:** 40,192
+**Snapshot:** 1 December 2026 · **Countries:** 42 · **Stations:** 406,514 · **Plugs:** 1,316,267 · **Stations with 150 kW or more:** 40,806
 
 ## Files
 
@@ -46,7 +46,7 @@ The figures come from the catalogue behind [GeoCharge](https://geocharge.net/), 
 
 Suggested citation:
 
-> GeoCharge (2026). *Public EV charging stations in Europe, by country* (snapshot 2026-11-16) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24272386
+> GeoCharge (2026). *Public EV charging stations in Europe, by country* (snapshot 2026-12-01) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24272386
 
 ## Contact
 
