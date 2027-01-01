@@ -1,0 +1,43 @@
+cc,iso,country,as_of,stations,plugs,dc_stations,ac_stations,dc_share_pct,kw_150_plus,kw_50_149,kw_22_49,kw_under_22,kw_unknown,stations_with_type2,stations_with_ccs2,stations_with_chademo,top_dc_networks,page
+nl,NL,Netherlands,2027-01-01,74448,185406,1763,72685,2.4,1134,490,7573,65203,48,73075,1755,565,"Fastned (187); Shell Recharge (187); E-Flux by Road (154); Vattenfall InCharge (121); Eneco (95)",https://geocharge.net/nl/
+de,DE,Germany,2027-01-01,72625,216585,19572,53053,26.9,11439,5029,40891,12226,3040,59520,19549,2252,"EnBW (2145); EWE Go (1002); Shell Recharge (939); Pfalzwerke (723); Lidl (709)",https://geocharge.net/de/
+gb,GB,United Kingdom,2027-01-01,55500,124162,6801,48699,12.3,1925,4263,6912,42358,42,51117,6442,3993,"bp pulse (925); MFG EV Power (609); Lidl (426); Osprey (407); ChargePlace Scotland (378)",https://geocharge.net/gb/
+fr,FR,France,2027-01-01,41239,180677,14614,26625,35.4,6025,4608,24352,4822,1432,38850,14486,5018,"IZIVIA (1325); Power Dot (1162); Lidl (902); Freshmile (813); Driveco (771)",https://geocharge.net/fr/
+be,BE,Belgium,2027-01-01,30033,120843,2494,27539,8.3,1456,863,18647,9047,20,28545,2489,46,"Lidl (211); Optiload (181); Electra (163); DATS 24 (153); Allego (112)",https://geocharge.net/be/nl/
+it,IT,Italy,2027-01-01,28452,77858,7925,20527,27.9,1440,6071,15618,5155,168,23988,7920,89,"Enel X Way (1206); Ewiva (403); Plenitude (389); Tesla (237); Alperia (99)",https://geocharge.net/it/
+es,ES,Spain,2027-01-01,18778,63546,7137,11641,38,1438,5205,6941,5184,10,15259,7098,3729,"Repsol (1229); Endesa X Way (1107); Iberdrola (961); Charging Together (556); Acciona (251)",https://geocharge.net/es/
+tr,TR,Türkiye,2027-01-01,13772,37947,8345,5427,60.6,3985,4079,4779,897,32,7263,8343,189,"Trugo (1362); ZES (791); Eşarj (731); WAT Mobilite (433); En Yakıt (353)",https://geocharge.net/tr/
+dk,DK,Denmark,2027-01-01,11976,57322,2303,9673,19.2,1299,617,5697,4016,347,10183,2281,259,"OK (489); Clever (462); Monta (340); E.ON Drive (178); Spirii (170)",https://geocharge.net/dk/
+se,SE,Sweden,2027-01-01,10705,68246,2958,7747,27.6,2333,421,5551,2330,70,8240,2832,539,"Virta (476); OKQ8 (337); Vattenfall InCharge (223); Circle K (215); ChargeNode (183)",https://geocharge.net/se/
+pt,PT,Portugal,2027-01-01,9105,20318,3981,5124,43.7,983,2791,3907,1402,22,6597,3980,1853,"Galp (859); EDP (556); Atlante (415); Powerdot (410); Iberdrola | bp pulse (351)",https://geocharge.net/pt/
+ch,CH,Switzerland,2027-01-01,6579,20110,1613,4966,24.5,542,730,3873,1088,346,5637,1584,528,"Energie 360° (268); Shell Recharge (229); eCarUp (203); M-Charge (192); Move (140)",https://geocharge.net/ch/de/
+pl,PL,Poland,2027-01-01,5976,15965,3340,2636,55.9,776,2318,2198,678,6,4837,3190,814,"GreenWay (616); Lidl (597); Powerdot (532); Kaufland (202); ORLEN (184)",https://geocharge.net/pl/
+fi,FI,Finland,2027-01-01,5636,35349,1384,4252,24.6,894,462,2591,1675,14,4816,1380,300,"ABC (300); K-Lataus (264); Plugit (193); Recharge (126); Lidl (115)",https://geocharge.net/fi/
+at,AT,Austria,2027-01-01,5456,16961,1693,3763,31,849,491,2594,1500,22,4309,1668,253,"Tesla (264); ChargePoint Austria (200); SMATRICS (115); da emobil (101); KELAG (89)",https://geocharge.net/at/
+gr,GR,Greece,2027-01-01,4367,10561,1253,3114,28.7,205,698,3200,236,28,3723,1251,244,"DEI Blue (411); NRG (236); EKO (197); Joltie (94); Lidl (91)",https://geocharge.net/gr/
+no,NO,Norway,2027-01-01,4335,33247,1926,2409,44.4,1487,353,932,1511,52,2939,1923,1164,"Recharge (286); Eviny (283); Mer (245); Tesla (181); Kople (166)",https://geocharge.net/no/
+ro,RO,Romania,2027-01-01,3810,10690,2293,1517,60.2,687,1323,1304,325,171,2812,2253,710,"iHunt (301); Eldrive (291); Renovatio e-charge (255); OMV (249); Kaufland (197)",https://geocharge.net/ro/
+cz,CZ,Czechia,2027-01-01,2652,8155,1321,1331,49.8,309,874,1311,155,3,2210,1313,848,"ČEZ (461); E.ON (267); PRE (185); Lidl (85); Tesla (72)",https://geocharge.net/cz/
+lt,LT,Lithuania,2027-01-01,2137,6293,878,1259,41.1,375,255,954,502,51,1549,877,189,"Ignitis ON (343); Enefit Volt (147); Eldrive (128); Elektrum Drive (67); Inbalance grid (60)",https://geocharge.net/lt/
+ie,IE,Ireland,2027-01-01,2123,8100,659,1464,31,243,332,1022,350,176,1685,652,282,"Ezo |Ireland (177); ePower (115); Applegreen (43); Circle K (26); Weev (16)",https://geocharge.net/ie/
+hu,HU,Hungary,2027-01-01,1987,5264,794,1193,40,178,332,1308,156,13,1521,782,424,"MVM Mobiliti (453); Shell Recharge (69); TEA (66); MOL Plugee (58); OMV (48)",https://geocharge.net/hu/
+sk,SK,Slovakia,2027-01-01,1568,5689,759,809,48.4,235,409,429,452,43,1181,751,208,"ZSE Drive (279); GreenWay (171); Lidl (128); OMV (66); Tesla (41)",https://geocharge.net/sk/
+si,SI,Slovenia,2027-01-01,1526,4402,406,1120,26.6,97,179,534,693,23,1360,395,135,"Lidl (59); Petrol (56); Porsche Slovenija (55); MEGA M (48); IMPLERA (27)",https://geocharge.net/si/
+bg,BG,Bulgaria,2027-01-01,1525,3637,834,691,54.7,311,402,711,72,29,853,835,100,"Fines Charging (359); Eldrive (263); Electrip (76); Elfinity (50); EVPoint (40)",https://geocharge.net/bg/
+hr,HR,Croatia,2027-01-01,913,2684,555,358,60.8,120,312,396,83,2,694,547,248,"ELEN (136); ChargePoint Austria (76); Tesla (61); Kaufland (54); Hrvatski Telekom d.d (37)",https://geocharge.net/hr/
+lv,LV,Latvia,2027-01-01,763,2693,637,126,83.5,315,263,179,6,0,408,637,259,"Ignitis ON (221); Elektrum Drive (173); e-mobi (141); Enefit Volt (60); Eleport (34)",https://geocharge.net/lv/
+ge,GE,Georgia,2027-01-01,729,1331,482,247,66.1,106,219,323,12,69,263,446,24,"mart EV (138); E-Space (77); EV Power GE (58); Charger Plus (47); Da-Tene (44)",https://geocharge.ge/
+ee,EE,Estonia,2027-01-01,697,2355,545,152,78.2,224,196,268,5,4,277,524,117,"Enefit Volt (208); Elektrum Drive (121); Ignitis ON (87); Alexela (45); Eleport (43)",https://geocharge.net/ee/
+is,IS,Iceland,2027-01-01,683,2808,382,301,55.9,96,132,431,22,2,557,252,189,"e1 (89); Ísorka (12); Orka Náttúrunnar (10); Tesla (7); ON Power CPO (1)",https://geocharge.net/is/
+lu,LU,Luxembourg,2027-01-01,526,1917,17,509,3.2,17,0,505,4,0,509,17,0,Chargy (17),https://geocharge.net/lu/fr/
+am,AM,Armenia,2027-01-01,500,1539,258,242,51.6,138,120,136,99,7,280,199,0,"EVAN (93); EcoCars (53); Team Energy (53); iCharge (47); Amperion (12)",https://geocharge.net/am/
+cy,CY,Cyprus,2027-01-01,272,580,27,245,9.9,9,11,244,8,0,259,26,7,"pcharge (14); EV Power (5); Lidl (5); EAC e-charge (2); Saascharge International (1)",https://geocharge.net/cy/
+rs,RS,Serbia,2027-01-01,219,539,161,58,73.5,15,120,73,9,2,108,159,18,"Charge&GO (70); Orion eMobility (59); Voltic (20); Tesla (4); Virta (1)",https://geocharge.net/rs/
+mt,MT,Malta,2027-01-01,212,484,25,187,11.8,0,10,196,5,1,201,25,15,"ctCharge (23); Charge My Ride (Malta) (1); Tesla (1)",https://geocharge.net/mt/
+ba,BA,Bosnia and Herzegovina,2027-01-01,93,170,36,57,38.7,5,20,51,8,9,69,37,5,"Orion eMobility (28); Tesla (3); PowerGo (1)",https://geocharge.net/ba/
+ad,AD,Andorra,2027-01-01,75,308,14,61,18.7,2,7,39,27,0,67,14,3,"Etecnic (6); Barter CPO (1); Electromaps (1)",https://geocharge.net/ad/
+mk,MK,North Macedonia,2027-01-01,69,138,16,53,23.2,10,5,53,1,0,56,16,2,"EVN (12); CHG (1); Orion eMobility (1)",https://geocharge.net/mk/
+me,ME,Montenegro,2027-01-01,64,183,20,44,31.3,1,8,43,11,1,52,20,7,"Voltic (9); Tesla (2); Greencar (Montenegro) (1); Petrol (1); Voltrelli (1)",https://geocharge.net/me/
+mc,MC,Monaco,2027-01-01,52,748,15,37,28.8,0,15,30,7,0,47,15,0,Monaco ON (15),https://geocharge.net/mc/
+li,LI,Liechtenstein,2027-01-01,46,104,9,37,19.6,2,6,32,6,0,42,9,4,"LKW (6); eCarUp AG (2); Tesla (1)",https://geocharge.net/li/
+sm,SM,San Marino,2027-01-01,23,64,0,23,0,0,0,22,1,0,23,0,0,,https://geocharge.net/sm/
